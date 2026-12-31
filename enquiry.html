@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enquiry | VELORA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>VELORA</h1>
+    <p>Handmade Gifts and Little Things</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="enquiry.html">Enquiry</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Send an Enquiry</h2>
+
+    <form id="enquiry-form" novalidate>
+      <label for="name">Your name</label>
+      <input type="text" id="name" name="name">
+      <span class="error" id="name-error"></span>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+      <span class="error" id="email-error"></span>
+
+      <label for="product">Product</label>
+      <select id="product" name="product">
+         <option value="">Choose a product</option>
+         <option>Vanilla Candle</option>
+         <option>Lavender Candle</option>
+         <option>Rose Candle</option>
+         <option>Beaded Bracelet</option>
+         <option>Pearl Earrings</option>
+         <option>Charm Necklace</option>
+         <option>Crochet Flower Bouquet</option>
+         <option>Crochet Rose</option>
+         <option>Crochet Sunflower</option>
+         <option>Initial Keychain</option>
+         <option>Heart Keychain</option>
+         <option>Flower Keychain</option>
+      </select>
+      <span class="error" id="product-error"></span>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5"></textarea>
+      <span class="error" id="message-error"></span>
+
+      <button type="submit">Send Enquiry</button>
+      <p id="success"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p> 2026 VELORA </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

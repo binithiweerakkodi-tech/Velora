@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | VELORA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>VELORA</h1>
+    <p>Handmade Gifts and Little Things</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="enquiry.html">Enquiry</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Our Products</h2>
+
+    <label for="category">Filter by category</label>
+    <select id="category">
+      <option value="all">All</option>
+      <option value="candles">Candles</option>
+      <option value="jewellery">Jewellery</option>
+      <option value="flowers">flowers</option>
+      <option value="keychains">Keychains</option>
+    </select>
+
+    <section class="product-grid">
+      <article class="product" data-category="candles">
+        <img src="images/candle2.jpg" alt="Vanilla candle in a glass jar">
+        <h3>Vanilla Candle</h3>
+        <p>Rs. 950</p>
+      </article>
+      <article class="product" data-category="candles">
+        <img src="images/candle.jpg" alt="Lavender candle">
+        <h3>Lavender Candle</h3>
+        <p>Rs. 1100</p>
+      </article>
+      <article class="product" data-category="candles">
+        <img src="images/candle3.jpg" alt="Rose scented candle">
+        <h3>Rose Candle</h3>
+        <p>Rs. 1200</p>
+      </article>
+
+      <article class="product" data-category="jewellery">
+        <img src="images/bracelet.jpg" alt="Beaded bracelet">
+        <h3>Beaded Bracelet</h3>
+        <p>Rs. 650</p>
+      </article>
+      <article class="product" data-category="jewellery">
+        <img src="images/earrings.jpg" alt="Rosegold earrings">
+        <h3>Rosegold Earrings</h3>
+        <p>Rs. 750</p>
+      </article>
+      <article class="product" data-category="jewellery">
+        <img src="images/necklace.jpg" alt="Charm necklace">
+        <h3>Charm Necklace</h3>
+        <p>Rs. 1300</p>
+      </article>
+
+      <article class="product" data-category="flowers">
+        <img src="images/flowers.jpg" alt="Handmade crochet flower bouquet">
+        <h3>Crochet Flower Bouquet</h3>
+        <p>Rs. 2500</p>
+      </article>
+      <article class="product" data-category="flowers">
+        <img src="images/rose.jpg" alt="Single crochet rose"> 
+        <h3>Crochet Rose</h3>
+        <p>Rs. 500</p>
+      </article>
+      <article class="product" data-category="flowers">
+        <img src="images/sunflower.jpg" alt="Crochet sunflower">
+        <h3>Crochet Sunflower</h3>
+        <p>Rs. 600</p>
+      </article>
+
+      <article class="product" data-category="keychains">
+        <img src="images/keychain3.jpg" alt="Handmade initial keychain">
+        <h3>Initial Keychain</h3>
+        <p>Rs. 450</p>
+      </article>
+      <article class="product" data-category="keychains">
+        <img src="images/keychain.jpg" alt="Heart keychain">
+        <h3>Heart Keychain</h3>
+        <p>Rs. 400</p>
+      </article>
+      <article class="product" data-category="keychains">
+        <img src="images/keychain2.jpg" alt="Flower keychain">
+        <h3>Flower Keychain</h3>
+        <p>Rs. 500</p>
+      </article>
+
+    </section>
+
+    <section>
+      <h2>Price Calculator</h2>
+      <label for="item">Product</label>
+      <select id="item">
+        <option value="950">Vanilla Candle</option>
+        <option value="1100">Lavender Candle</option>
+        <option value="1200">Rose Candle</option>
+        <option value="650">Beaded Bracelet</option>
+        <option value="750">Pearl Earrings</option>
+        <option value="1300">Charm Necklace</option>
+        <option value="1800">Crochet Flower Bouquet</option>
+        <option value="500">Crochet Rose</option>
+        <option value="600">Crochet Sunflower</option>
+        <option value="450">Initial Keychain</option>
+        <option value="400">Heart Keychain</option>
+        <option value="500">Flower Keychain</option>
+</select>
+
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" min="1" max="20" value="1">
+
+      <p id="total">Total: Rs. 950</p>
+    </section>
+  </main>
+
+  <footer>
+    <p> 2026 VELORA</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

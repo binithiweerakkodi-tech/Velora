@@ -1,0 +1,132 @@
+:root {
+  --sage: #b7c4a8;
+  --dark-sage: #4f6344;
+  --brown: #5c4033;
+  --beige: #e8dcc8;
+  --ivory: #fffdf5;
+}
+
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: var(--ivory);
+  color: var(--brown);
+}
+
+h1, h2, h3 { font-family: Georgia, serif; }
+
+img { max-width: 100%; height: auto; border-radius: 10px; }
+
+
+header {
+  background: var(--sage);
+  color: #2f221b;
+  text-align: center;
+  padding: 20px;
+}
+header h1 { margin: 0; letter-spacing: 6px; }
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+nav a {
+  color: #2f221b;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+nav a:hover { background: var(--ivory); }
+
+
+main { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+section {
+  background: var(--beige);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+
+main a { color: var(--dark-sage); font-weight: bold; }
+main section > img { display: block; margin-bottom: 10px; }
+
+
+.product-grid,
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.product,
+figure {
+  margin: 0;
+  background: var(--ivory);
+  border: 2px solid var(--sage);
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+}
+.product:hover, figure:hover { border-color: var(--brown); }
+
+.product img,
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+
+label { display: block; margin-top: 12px; font-weight: bold; }
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  border: 1px solid var(--brown);
+  border-radius: 8px;
+  background: var(--ivory);
+}
+
+button {
+  margin-top: 16px;
+  padding: 10px 24px;
+  font: inherit;
+  background: var(--dark-sage);
+  color: var(--ivory);
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+button:hover { background: var(--brown); }
+
+a:focus, button:focus, input:focus, select:focus, textarea:focus {
+  outline: 3px solid var(--brown);
+  outline-offset: 2px;
+}
+
+.error { display: block; color: #9b1c1c; font-size: 0.9rem; }
+
+footer {
+  background: var(--brown);
+  color: var(--ivory);
+  text-align: center;
+  padding: 12px;
+}
+
+
+@media (min-width: 600px) {
+  .product-grid, .gallery { grid-template-columns: repeat(2, 1fr); }
+}
+
+
+@media (min-width: 900px) {
+  .product-grid, .gallery { grid-template-columns: repeat(4, 1fr); }
+}
